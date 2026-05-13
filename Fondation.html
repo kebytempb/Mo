@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-overlay {
+            background: linear-gradient(rgba(20, 40, 90, 0.85), rgba(20, 40, 90, 0.85)), 
+                        url('https://images.unsplash.com/photo-1541339907198-e08756ebafe3?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex flex-col items-center" style="background-color: whitesmoke;">
+
+     <header class="bg-white border-b border-gray-100 px-6 py-2 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <!-- Logo - Referencing image_2aeca2.png -->
+            <div class="flex-shrink-0">
+                <img src="image_2aeca2.png" alt="Start-Rite Schools Logo" class="h-16 w-auto">
+            </div>
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-center">
+      <ul class="flex items-center space-x-12 font-bold text-blue-900 text-lg">
+        
+        <!-- Standard Links -->
+        <li><a href="index2.html" class="hover:text-red-600 transition-colors">Home</a></li>
+        <li><a href="About2.html" class="hover:text-red-600 transition-colors">About Us</a></li>
+
+        <!-- Admissions Dropdown Group -->
+        <li class="relative group h-20 flex items-center">
+          <!-- Text turns red on hover -->
+          <a href="#" class="group-hover:text-red-600 transition-colors py-2">
+            Admissions
+          </a>
+          
+          <!-- Red Underline: Positioned exactly at the bottom of the nav bar -->
+          <div class="absolute bottom-0 left-0 w-full h-1 bg-red-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+
+          <!-- Dropdown Menu: Pushed down so it doesn't cover the red line -->
+          <div class="absolute top-[80px] left-0 w-72 bg-[#f0f0f0] shadow-xl border-t border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="Process.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors border-b border-gray-200/50">
+              Admission Process
+            </a>
+            <a href="Admission.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Apply to Sainagel
+            </a>
+          </div>
+        </li>
+
+         <!-- Academic Dropdown Group -->
+        <li class="relative group h-20 flex items-center">
+          <!-- Text turns red on hover -->
+          <a href="#" class="group-hover:text-red-600 transition-colors py-2">
+            Academics
+          </a>
+          
+          <!-- Red Underline: Positioned exactly at the bottom of the nav bar -->
+          <div class="absolute bottom-0 left-0 w-full h-1 bg-red-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+
+          <!-- Dropdown Menu: Pushed down so it doesn't cover the red line -->
+          <div class="absolute top-[80px] left-0 w-72 bg-[#f0f0f0] shadow-xl border-t border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="Fondation.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors border-b border-gray-200/50">
+              Foundation & Nursery
+            </a>
+            <a href="Primary.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Primary
+            </a>
+            <a href="Junior Secondary.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Secondary
+            </a>
+          </div>
+        </li>
+
+        <li><a href="Contact.html" class="hover:text-red-600 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+            <!-- Search Icon -->
+            <div class="flex-shrink-0">
+                <button class="text-[#1e3a8a] p-2 hover:bg-gray-100 rounded-full transition-all">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </header>

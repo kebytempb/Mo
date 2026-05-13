@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Angel's Academy | Excellence in Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- Navigation -->
+     <!-- Header Section -->
+    <header class="bg-white border-b border-gray-100 px-6 py-2 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <!-- Logo - Referencing image_2aeca2.png -->
+            <div class="flex-shrink-0">
+                <img src="image_2aeca2.png" alt="Start-Rite Schools Logo" class="h-16 w-auto">
+            </div>
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-center">
+      <ul class="flex items-center space-x-12 font-bold text-blue-900 text-lg">
+        
+        <!-- Standard Links -->
+        <li><a href="index.html" class="hover:text-red-600 transition-colors">Home</a></li>
+        <li><a href="About.html" class="hover:text-red-600 transition-colors">About Us</a></li>
+
+        <!-- Admissions Dropdown Group -->
+        <li class="relative group h-20 flex items-center">
+          <!-- Text turns red on hover -->
+          <a href="#" class="group-hover:text-red-600 transition-colors py-2">
+            Admissions
+          </a>
+          
+          <!-- Red Underline: Positioned exactly at the bottom of the nav bar -->
+          <div class="absolute bottom-0 left-0 w-full h-1 bg-red-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+
+          <!-- Dropdown Menu: Pushed down so it doesn't cover the red line -->
+          <div class="absolute top-[80px] left-0 w-72 bg-[#f0f0f0] shadow-xl border-t border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="Process.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors border-b border-gray-200/50">
+              Admission Process
+            </a>
+            <a href="Admission.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Apply to Sainagel
+            </a>
+          </div>
+        </li>
+
+        <!-- Academic Dropdown Group -->
+        <li class="relative group h-20 flex items-center">
+          <!-- Text turns red on hover -->
+          <a href="#" class="group-hover:text-red-600 transition-colors py-2">
+            Academics
+          </a>
+          
+          <!-- Red Underline: Positioned exactly at the bottom of the nav bar -->
+          <div class="absolute bottom-0 left-0 w-full h-1 bg-red-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+
+          <!-- Dropdown Menu: Pushed down so it doesn't cover the red line -->
+          <div class="absolute top-[80px] left-0 w-72 bg-[#f0f0f0] shadow-xl border-t border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="Fondation.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors border-b border-gray-200/50">
+              Foundation & Nursery
+            </a>
+            <a href="Primary.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Primary
+            </a>
+            <a href="Junior Secondary.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Secondary
+            </a>
+          </div>
+        </li>
+        <li><a href="Contact1.html" class="hover:text-red-600 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-blue-900 h-[600px] flex items-center text-white">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1523050853064-8521a3998319?auto=format&fit=crop&q=80&w=2000" 
+                 alt="School Building" class="w-full h-full object-cover opacity-30">
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Empowering Minds,<br><span class="text-yellow-400">Shaping Futures.</span></h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl text-gray-200">Providing a world-class education that nurtures creativity, critical thinking, and character in every student.</p>
+            <div class="flex space-x-4">
+                <a href="Admission.html" class="bg-yellow-500 text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-yellow-400">Apply Now</a>
+                <a href="#" class="border-2 border-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-blue-900 transition">Virtual Tour</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Why Choose Us?</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="p-8 border rounded-xl hover:shadow-xl transition text-center">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-graduation-cap text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Academic Excellence</h3>
+                    <p class="text-gray-600">Consistently ranked among the top schools for national examinations and global competitions.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 border rounded-xl hover:shadow-xl transition text-center">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-microscope text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Modern Facilities</h3>
+                    <p class="text-gray-600">State-of-the-art labs, libraries, and sports complexes designed for holistic development.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 border rounded-xl hover:shadow-xl transition text-center">
+                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Excellent Facilities</h3>
+                    <p class="text-gray-600">Our educators are mentors dedicated to unlocking the potential of every single child.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-blue-800 py-16 text-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <div class="text-4xl font-bold mb-2">1,200+</div>
+                <div class="text-blue-200">Students</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold mb-2">85</div>
+                <div class="text-blue-200">Expert Teachers</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold mb-2">15+</div>
+                <div class="text-blue-200">Sports Clubs</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold mb-2">99%</div>
+                <div class="text-blue-200">Pass Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">What Our Parents Say</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-600">
+                    <p class="text-gray-600 italic mb-6">"Choosing St. Angel's was the best decision for our daughter. The balance between academic rigor and emotional support is truly unique."</p>
+                    <div class="flex items-center">
+                        <div class="ml-3">
+                            <p class="font-bold text-gray-900">Mrs. Adewale</p>
+                            <p class="text-sm text-gray-500">Parent of Grade 4 Student</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-600">
+                    <p class="text-gray-600 italic mb-6">"The focus on technology and innovation prepared my son for his university transition perfectly. The teachers here really care."</p>
+                    <div class="flex items-center">
+                        <div class="ml-3">
+                            <p class="font-bold text-gray-900">Dr. Ibrahim</p>
+                            <p class="text-sm text-gray-500">Parent of Alumnus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Call to Action / Newsletter -->
+    <section class="py-16 bg-blue-900 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-blue-800 rounded-3xl p-8 md:p-16 flex flex-col md:flex-row items-center justify-between">
+                <div class="mb-8 md:mb-0 md:mr-8 text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to join our community?</h2>
+                    <p class="text-blue-100 text-lg">Download our 2026 prospectus or book a school tour today.</p>
+                </div>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="bg-white text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-gray-100 text-center transition">Download Brochure</a>
+                    <a href="#" class="bg-yellow-500 text-blue-900 px-8 py-4 rounded-xl font-bold hover:bg-yellow-400 text-center transition">Book a Visit</a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative Circle -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-blue-700 rounded-full opacity-50"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold mb-4">St. Angel's Academy</h2>
+            <p class="text-gray-400 mb-6">Bwari, Abuja, Nigeria</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-blue-400"><i class="fab fa-facebook-f text-xl"></i></a>
+                <a href="#" class="hover:text-blue-400"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="hover:text-blue-400"><i class="fab fa-twitter text-xl"></i></a>
+            </div>
+            <p class="text-sm text-gray-500">&copy; 2026 St. Angel's Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

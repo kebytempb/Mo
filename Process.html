@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-overlay {
+            background: linear-gradient(rgba(20, 40, 90, 0.85), rgba(20, 40, 90, 0.85)), 
+                        url('https://images.unsplash.com/photo-1541339907198-e08756ebafe3?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+     
+    <!-- Navigation -->
+     <!-- Header Section -->
+    <header class="bg-white border-b border-gray-100 px-6 py-2 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <!-- Logo - Referencing image_2aeca2.png -->
+            <div class="flex-shrink-0">
+                <img src="image_2aeca2.png" alt="Start-Rite Schools Logo" class="h-16 w-auto">
+            </div>
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-center">
+      <ul class="flex items-center space-x-12 font-bold text-blue-900 text-lg">
+        
+        <!-- Standard Links -->
+        <li><a href="index.html" class="hover:text-red-600 transition-colors">Home</a></li>
+        <li><a href="About.html" class="hover:text-red-600 transition-colors">About Us</a></li>
+
+        <!-- Admissions Dropdown Group -->
+        <li class="relative group h-20 flex items-center">
+          <!-- Text turns red on hover -->
+          <a href="#" class="group-hover:text-red-600 transition-colors py-2">
+            Admissions
+          </a>
+          
+          <!-- Red Underline: Positioned exactly at the bottom of the nav bar -->
+          <div class="absolute bottom-0 left-0 w-full h-1 bg-red-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+
+          <!-- Dropdown Menu: Pushed down so it doesn't cover the red line -->
+          <div class="absolute top-[80px] left-0 w-72 bg-[#f0f0f0] shadow-xl border-t border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="Process.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors border-b border-gray-200/50">
+              Admission Process
+            </a>
+            <a href="Admission.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Apply to Sainagel
+            </a>
+          </div>
+        </li>
+
+        <!-- Academic Dropdown Group -->
+        <li class="relative group h-20 flex items-center">
+          <!-- Text turns red on hover -->
+          <a href="#" class="group-hover:text-red-600 transition-colors py-2">
+            Academics
+          </a>
+          
+          <!-- Red Underline: Positioned exactly at the bottom of the nav bar -->
+          <div class="absolute bottom-0 left-0 w-full h-1 bg-red-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+
+          <!-- Dropdown Menu: Pushed down so it doesn't cover the red line -->
+          <div class="absolute top-[80px] left-0 w-72 bg-[#f0f0f0] shadow-xl border-t border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+            <a href="Fondation.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors border-b border-gray-200/50">
+              Foundation & Nursery
+            </a>
+            <a href="Primary.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Primary
+            </a>
+            <a href="Junior Secondary.html" class="block px-8 py-5 text-gray-700 hover:text-red-600 hover:bg-gray-200 transition-colors">
+              Secondary
+            </a>
+          </div>
+        </li>
+        <li><a href="Contact.html" class="hover:text-red-600 transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+        </div>
+    </header>
+
+   <!-- Banner Section -->
+  <!-- Referencing image_2aeca2.png for the background texture -->
+  <section class="relative w-full h-64 bg-cover bg-center flex items-center" style="background-image: url('image_2aeca2.png');">
+    <!-- Dark overlay to match the image tint -->
+    <div class="absolute inset-0 bg-blue-950/80 backdrop-blur-[2px]"></div>
+    
+    <div class="max-w-7xl mx-auto w-full px-6 relative z-10">
+      <h1 class="text-blue-900 text-5xl font-bold opacity-80">
+        Admission Process
+      </h1>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto py-16 px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">Admission Process</h2>
+            <p class="mt-4 text-lg text-gray-600">Follow these simple steps to secure your enrollment for the 2026 academic year.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <!-- Step 1 -->
+            <div class="relative flex flex-col items-center text-center">
+                <div class="flex items-center justify-center w-16 h-16 bg-blue-600 text-white rounded-full text-xl font-bold mb-4 shadow-lg ring-4 ring-blue-100">
+                    1
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800">Online Inquiry</h3>
+                <p class="mt-2 text-sm text-gray-500">Fill out the digital interest form to receive our latest prospectus and program details.</p>
+                <!-- Connector Line (Visible on Desktop) -->
+                <div class="hidden md:block absolute top-8 left-[60%] w-full h-0.5 bg-gray-200"></div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="relative flex flex-col items-center text-center">
+                <div class="flex items-center justify-center w-16 h-16 bg-blue-600 text-white rounded-full text-xl font-bold mb-4 shadow-lg ring-4 ring-blue-100">
+                    2
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800">Documentation</h3>
+                <p class="mt-2 text-sm text-gray-500">Upload your academic transcripts, ID proof, and recommendation letters to our portal.</p>
+                <div class="hidden md:block absolute top-8 left-[60%] w-full h-0.5 bg-gray-200"></div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="relative flex flex-col items-center text-center">
+                <div class="flex items-center justify-center w-16 h-16 bg-blue-600 text-white rounded-full text-xl font-bold mb-4 shadow-lg ring-4 ring-blue-100">
+                    3
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800">Interview</h3>
+                <p class="mt-2 text-sm text-gray-500">Schedule a virtual or in-person meeting with our admissions committee.</p>
+                <div class="hidden md:block absolute top-8 left-[60%] w-full h-0.5 bg-gray-200"></div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="relative flex flex-col items-center text-center">
+                <div class="flex items-center justify-center w-16 h-16 bg-green-500 text-white rounded-full text-xl font-bold mb-4 shadow-lg ring-4 ring-green-100">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800">Enrollment</h3>
+                <p class="mt-2 text-sm text-gray-500">Receive your offer letter, pay the registration fee, and welcome to the campus!</p>
+            </div>
+
+        </div>
+
+        <!-- Call to Action -->
+        <div class="mt-16 text-center">
+            <a href="Admission.html" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 ease-in-out transform hover:-translate-y-1">
+                Start Your Application
+            </a>
+        </div>
+    </section>
+</body>
+</html>
